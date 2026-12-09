@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This is my build of [Sesame](https://github.com/dorianborian/sesame-robot), the open-source ESP32 quadruped designed by Dorian Todd ([@dorianborian](https://github.com/dorianborian)).**
+> The design, firmware, CAD and PCBs are his and the community's (Apache-2.0). My part: 3D printing, circuit assembly, servo calibration and testing at the Tinkerers' Lab, Sanjivani University, plus the notes in this copy. Please star the original repo.
+
 <div align="center">
 
 # 🤖 Sesame Robot
@@ -21,11 +25,6 @@
 </div>
 
 ---
-
-> [!NOTE]
-> **Hardware Replication & Makerspace Bring-Up by Soham Kadu**:  
-> This repository hosts the firmware, CAD files, and V3.1 power distribution PCB designs for the open-source Sesame Quadruped Robot originally developed by [Dorian Borian](https://github.com/dorianborian/sesame-robot).  
-> **Physical 3D printing, circuit assembly, servo calibration, and testing conducted by Soham Kadu** at Sanjivani Tinkerers' Lab.
 
 ## 👋 About
 
